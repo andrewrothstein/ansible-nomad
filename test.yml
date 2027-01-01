@@ -1,6 +1,8 @@
 ---
 - name: Testing andrewrothstein.nomad
   hosts: all
+  vars:
+    hashi_require_pinned_checksums: true
   tasks:
     - name: Installing andrewrothstein.nomad
       ansible.builtin.include_role:

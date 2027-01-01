@@ -13,3 +13,4 @@
       - name: '{{ nomad_app.name | default("nomad") }}'
         ver: '{{ nomad_app.ver | default(nomad_ver) }}'
         meta: '{{ nomad_app.meta | default("") }}'
+        checksums: '{{ nomad_app.checksums | default(nomad_checksums) }}'
